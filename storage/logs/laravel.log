@@ -1,0 +1,30 @@
+[2026-12-17 05:33:08] local.ERROR: include(C:\Users\ASUS\kelompok1\vendor\composer/../../app/Providers/AppServiceProvider.php): Failed to open stream: No such file or directory {"exception":"[object] (ErrorException(code: 0): include(C:\\Users\\ASUS\\kelompok1\\vendor\\composer/../../app/Providers/AppServiceProvider.php): Failed to open stream: No such file or directory at C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php:576)
+[stacktrace]
+#0 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(262): Illuminate/Foundation/Bootstrap/HandleExceptions->handleError(2, 'include(C://User...', 'C://Users//ASUS//k...', 576)
+#1 C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php(576): Illuminate/Foundation/Bootstrap/HandleExceptions->{closure:Illuminate/Foundation/Bootstrap/HandleExceptions::forwardsTo():261}(2, 'include(C://User...', 'C://Users//ASUS//k...', 576)
+#2 C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php(576): include('C://Users//ASUS//k...')
+#3 C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php(427): {closure:Composer/Autoload/ClassLoader::initializeIncludeClosure():575}('C://Users//ASUS//k...')
+#4 [internal function]: Composer/Autoload/ClassLoader->loadClass('App//Providers//A...')
+#5 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(51): class_exists('App//Providers//A...')
+#6 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(33): Illuminate/Foundation/Bootstrap/RegisterProviders->mergeAdditionalProviders(Object(Illuminate/Foundation/Application))
+#7 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(349): Illuminate/Foundation/Bootstrap/RegisterProviders->bootstrap(Object(Illuminate/Foundation/Application))
+#8 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(518): Illuminate/Foundation/Application->bootstrapWith(Array)
+#9 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(202): Illuminate/Foundation/Console/Kernel->bootstrap()
+#10 Command line code(1): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#11 {main}
+"} 
+[2026-12-17 05:33:08] local.ERROR: include(C:\Users\ASUS\kelompok1\vendor\composer/../../app/Providers/AppServiceProvider.php): Failed to open stream: No such file or directory {"exception":"[object] (ErrorException(code: 0): include(C:\\Users\\ASUS\\kelompok1\\vendor\\composer/../../app/Providers/AppServiceProvider.php): Failed to open stream: No such file or directory at C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php:576)
+[stacktrace]
+#0 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(262): Illuminate/Foundation/Bootstrap/HandleExceptions->handleError(2, 'include(C://User...', 'C://Users//ASUS//k...', 576)
+#1 C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php(576): Illuminate/Foundation/Bootstrap/HandleExceptions->{closure:Illuminate/Foundation/Bootstrap/HandleExceptions::forwardsTo():261}(2, 'include(C://User...', 'C://Users//ASUS//k...', 576)
+#2 C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php(576): include('C://Users//ASUS//k...')
+#3 C:/Users/ASUS/kelompok1/vendor/composer/ClassLoader.php(427): {closure:Composer/Autoload/ClassLoader::initializeIncludeClosure():575}('C://Users//ASUS//k...')
+#4 [internal function]: Composer/Autoload/ClassLoader->loadClass('App//Providers//A...')
+#5 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(51): class_exists('App//Providers//A...')
+#6 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(33): Illuminate/Foundation/Bootstrap/RegisterProviders->mergeAdditionalProviders(Object(Illuminate/Foundation/Application))
+#7 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(349): Illuminate/Foundation/Bootstrap/RegisterProviders->bootstrap(Object(Illuminate/Foundation/Application))
+#8 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(518): Illuminate/Foundation/Application->bootstrapWith(Array)
+#9 C:/Users/ASUS/kelompok1/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(202): Illuminate/Foundation/Console/Kernel->bootstrap()
+#10 Command line code(1): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#11 {main}
+"} 
